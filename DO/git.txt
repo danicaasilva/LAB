@@ -1,0 +1,27 @@
+git --version
+git config --global --list
+git config --global user.name ""
+git config --global user.email ""
+
+git init
+git add .
+git commit -m "initial gradle"
+
+git branch -M main
+git remote add origin https://github.com/danicaasilva/gradle.git
+git push -u origin main
+
+git checkout -b feature-branch
+git add .
+git commit -m "feature branch change"
+git push origin feature-branch
+
+git checkout main
+git add commit -m "main branch conflict change"
+git push origin main
+
+git merge feature-branch
+
+git add build.gradle
+git commit -m "Resolved"
+git push origin main
