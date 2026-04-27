@@ -1,0 +1,5 @@
+java -jar jenkins.war --httpPort=8085
+http://localhost:8085
+netstat -ano | findstr 8085
+java -jar jenkins.war
+http://localhost:8080
